@@ -25,6 +25,7 @@
   - コーディネート詳細をレスポンシブにする
     - ポイント
       - スマホで書いた設定を消さないといけない(余白など)
+    - [参考：TailwindCSS レスポンシブデザイン](https://tailwindcss.jp/docs/responsive-design)
 
 
 ## 20220614
