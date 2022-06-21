@@ -11,6 +11,7 @@
   - フィルターの選択肢もアイコンにしたい
     - 猫、犬
     - 色
+- 共有会で説明したこと
   - HTML&CSSの教科書
     - 第7章 ページ内の構造
        - 1.基本構造を示す要素（article/aside/section/header/footer/main/address）
