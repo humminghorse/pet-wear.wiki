@@ -9,6 +9,7 @@
     - ナビゲーション(パンくずとかタブとか)
     - メイン
     - フッター
+  - テーブルをどこかに作る
 
 ## 20220621
 - [進捗](https://github.com/humminghorse/pet-wear/pull/2)
