@@ -2,7 +2,19 @@
 - [進捗](https://github.com/humminghorse/pet-wear/pull/3)
   - コーディネート詳細のレスポンシブ対応
 - 共有会で説明したこと
-  - 
+  - Flexboxのレイアウト（w-1/2 & flex-shrink-0 & w-1/2 パターン）
+  - @media screen and (max-width: **px)の使い方
+  - 空白文字をレイアウトで使わないように気を付ける
+  - セクショニングタグ
+  - リセットCSSの概念や種類
+    - [参考：概念の説明記事](https://skillhub.jp/blogs/285)
+    - [Tailwind preflight 1.9日本語](https://tailwindcss.jp/docs/preflight)
+    - [Tailwind preflight 3.x英語](https://tailwindcss.com/docs/preflight)
+        - Tailwindでは、[modern-normalize](https://github.com/sindresorhus/modern-normalize)使ったTailwind用のリセットをBaseスタイルとして採用
+  - Gridレイアウトに向けて、Tableタグの使い方の説明
+    - HTML&CSSの教科書
+      - 第10章 フォームとテーブル
+         - 3.テーブル関連の要素
 - 次までの課題
   - 他のページをレスポンシブにする
     - タブのレスポンシブ対応が難しそう
