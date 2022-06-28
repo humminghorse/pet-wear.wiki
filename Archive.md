@@ -1,3 +1,13 @@
+## 20220628
+- [進捗](https://github.com/humminghorse/pet-wear/pull/3)
+  - コーディネート詳細のレスポンシブ対応
+- 次までの課題
+  - 他のページをレスポンシブにする
+  - セクショニングタグを入れる
+    - ヘッダー
+    - メイン
+    - 
+
 ## 20220621
 - [進捗](https://github.com/humminghorse/pet-wear/pull/2)
   - ペット一覧
