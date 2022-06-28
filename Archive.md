@@ -12,6 +12,7 @@
     - メイン
     - フッター
   - テーブルをどこかに作る
+    - テーブルに適したコンテンツを考える
     - tailwindでもdaisyでも
     - https://tailwindcss.com/docs/border-collapse
     - https://daisyui.com/components/table/
