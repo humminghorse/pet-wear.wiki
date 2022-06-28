@@ -2,9 +2,10 @@
 - [進捗](https://github.com/humminghorse/pet-wear/pull/3)
   - コーディネート詳細のレスポンシブ対応
 - 共有会で説明したこと
-  - Flexboxのレイアウト（w-1/2 & flex-shrink-0 & w-1/2 パターン）
-  - @media screen and (max-width: **px)の使い方
-  - 空白文字をレイアウトで使わないように気を付ける
+  - daisyUIの[navbar](https://daisyui.com/components/navbar/)のレイアウト解説
+    - Flexboxのレイアウト（w-1/2 & flex-shrink-0 & w-1/2 パターン）
+  - 小技編：@media screen and (max-width: **px)の使い方
+  - SEO的な部分含めて：空白文字をレイアウトで使わないように気を付ける
   - セクショニングタグ
   - リセットCSSの概念や種類
     - [参考：概念の説明記事](https://skillhub.jp/blogs/285)
