@@ -10,6 +10,9 @@
     - メイン
     - フッター
   - テーブルをどこかに作る
+    - tailwindでもdaisyでも
+    - https://tailwindcss.com/docs/border-collapse
+    - https://daisyui.com/components/table/
 
 ## 20220621
 - [進捗](https://github.com/humminghorse/pet-wear/pull/2)
