@@ -19,6 +19,7 @@
 - 次までの課題
   - 他のページをレスポンシブにする
     - タブのレスポンシブ対応が難しそう
+    - [ヒント：これの左のメニューをSP時のみ採用してみるもありかなと思います](https://daisyui.com/components/navbar/#navbar-with-dropdown-center-logo-and-icon)
   - セクショニングタグを入れる
     - ヘッダー
     - ナビゲーション(パンくずとかタブとか)
