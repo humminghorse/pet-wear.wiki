@@ -1,3 +1,17 @@
+## 20220705
+今日やったこと
+- レスポンシブレイアウトと余白
+  - @mediaと@screen（Tailwind）
+  - object-fit（画像）
+  - gap/margin/padding
+  - position stickyとfixed
+- HTMLとCSSの教科書
+  - 第11章　P247 相対配置と絶対配置
+次回
+- レスポンシブ続き
+Stickyの説明サイト
+https://coliss.com/articles/build-websites/operation/css/css-position-sticky-how-it-really-works.html
+
 ## 20220628
 - [進捗](https://github.com/humminghorse/pet-wear/pull/3)
   - コーディネート詳細のレスポンシブ対応
