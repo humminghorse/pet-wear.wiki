@@ -1,3 +1,13 @@
+## 20220712
+進捗: https://github.com/humminghorse/pet-wear/pull/6
+今日やったこと:
+- https://tailwindcss.com/docs/aspect-ratio
+- アクセシビリティ
+  - WAI-ARIA
+    - https://developer.mozilla.org/ja/docs/Learn/Accessibility/WAI-ARIA_basics
+    - https://www.amazon.co.jp/%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%E3%80%8CWAI-ARIA-1-0%E3%80%8D%E4%BB%95%E6%A7%98%E8%A7%A3%E8%AA%AC%E6%9B%B8-%E5%A4%A7%E8%97%A4-%E5%B9%B9-ebook/dp/B016XKNV9M
+  - https://weba11y.jp/basics/accessibility/accessibility_index/
+  
 ## 20220705
 今日やったこと
 - レスポンシブレイアウトと余白
