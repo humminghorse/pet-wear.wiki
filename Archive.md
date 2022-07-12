@@ -1,7 +1,7 @@
 ## 20220712
 進捗: https://github.com/humminghorse/pet-wear/pull/6 
 
-#### 今日やったこと
+今日やったこと
 - Semantic Elements（セクショニングタグ）
   - 今の時点では、深く考えず、header/main/footer/nav程度のセクショニングタグを入れましょう
   - 「Semantic Elements」とも呼ばれるようです（今更、すみません...）
