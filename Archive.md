@@ -1,5 +1,5 @@
 ## 20220712
-進捗: https://github.com/humminghorse/pet-wear/pull/6
+進捗: https://github.com/humminghorse/pet-wear/pull/6 
 今日やったこと:
 - https://tailwindcss.com/docs/aspect-ratio
 - アクセシビリティ
