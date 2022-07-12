@@ -4,7 +4,7 @@
 ## 今日やったこと
 - Semantic Elements（セクショニングタグ）
   - 今の時点では、深く考えず、header/main/footer/nav程度のセクショニングタグを入れましょう
-  - 正確には「Semantic Elements」と呼ばれるようです（今更、すみません...）
+  - 「Semantic Elements」とも呼ばれるようです（今更、すみません...）
     - 参考記事
       - [HTML Semantic Elements](https://www.w3schools.com/html/html5_semantic_elements.asp)
       - [HTML5/最新のセマンティックウェブの書き方や使い方を徹底解説](https://foreignwebdesigner.com/semantic-web)
