@@ -1,12 +1,29 @@
 ## 20220712
 進捗: https://github.com/humminghorse/pet-wear/pull/6 
-今日やったこと:
-- https://tailwindcss.com/docs/aspect-ratio
-- アクセシビリティ
-  - WAI-ARIA
-    - https://developer.mozilla.org/ja/docs/Learn/Accessibility/WAI-ARIA_basics
-    - https://www.amazon.co.jp/%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%E3%80%8CWAI-ARIA-1-0%E3%80%8D%E4%BB%95%E6%A7%98%E8%A7%A3%E8%AA%AC%E6%9B%B8-%E5%A4%A7%E8%97%A4-%E5%B9%B9-ebook/dp/B016XKNV9M
-  - https://weba11y.jp/basics/accessibility/accessibility_index/
+
+## 今日やったこと
+- Semantic Elements（セクショニングタグ）
+  - 今の時点では、深く考えず、header/main/footer/nav程度のセクショニングタグを入れましょう
+  - 正確には「Semantic Elements」と呼ばれるようです（今更、すみません...）
+    - 参考記事
+      - [HTML Semantic Elements](https://www.w3schools.com/html/html5_semantic_elements.asp)
+      - [HTML5/最新のセマンティックウェブの書き方や使い方を徹底解説](https://foreignwebdesigner.com/semantic-web)
+  - Webアクセシビリティについて考える
+    - アクセシビリティの参考記事
+      - [mdn:Accessibility (アクセシビリティ)](https://developer.mozilla.org/ja/docs/Glossary/Accessibility)
+      - [Webアクセシビリティとは？](https://weba11y.jp/basics/accessibility/accessibility_index/)
+　　 　- 国際的なアクセシビリティ標準　[WCAG standard](https://www.w3.org/TR/WCAG21/)
+    - WAI-ARIAの参考記事など
+      - [mdn:WAI-ARIAの基本](https://developer.mozilla.org/ja/docs/Learn/Accessibility/WAI-ARIA_basics)
+      - [わかりやすい「WAI-ARIA 1.0」仕様解説書](https://www.amazon.co.jp/%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%E3%80%8CWAI-ARIA-1-0%E3%80%8D%E4%BB%95%E6%A7%98%E8%A7%A3%E8%AA%AC%E6%9B%B8-%E5%A4%A7%E8%97%A4-%E5%B9%B9-ebook/dp/B016XKNV9M)
+　　 - フロントエンド（テスト・QA・アクセシビリティ）
+      - アプリ・サービスで、QAエンジニアリングが注目されつつある中、テストの項目として、アクセシビリティも含まれる場合が増えてきている
+      - [テスト・パフォーマンス・アクセシビリティ・セキュリティの4大品質に取り組むメルペイのフロントエンドチーム](https://engineering.mercari.com/blog/entry/20220209-7dbffabb5e/)
+- 画像のアスペクト比対応（正円の画像にしたい）
+  - [mdn/cssプロパティ・aspect-ratio](https://developer.mozilla.org/ja/docs/Web/CSS/aspect-ratio)
+  - [tailwind/aspect-ratio](https://tailwindcss.com/docs/aspect-ratio)
+    - Safariも行けそうでした [caniuse/aspect-ratio](https://caniuse.com/?search=aspect-ratio)
+      - cssのプロパティが使えるブラウザを確認するには[caniuse](https://caniuse.com/)を使いましょう
   
 ## 20220705
 今日やったこと
