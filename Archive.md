@@ -12,7 +12,7 @@
     - アクセシビリティの参考記事
       - [mdn:Accessibility (アクセシビリティ)](https://developer.mozilla.org/ja/docs/Glossary/Accessibility)
       - [Webアクセシビリティとは？](https://weba11y.jp/basics/accessibility/accessibility_index/)
-　　 　- 国際的なアクセシビリティ標準　[WCAG standard](https://www.w3.org/TR/WCAG21/)
+      - 国際的なアクセシビリティ標準　[WCAG standard](https://www.w3.org/TR/WCAG21/)
     - WAI-ARIAの参考記事など
       - [mdn:WAI-ARIAの基本](https://developer.mozilla.org/ja/docs/Learn/Accessibility/WAI-ARIA_basics)
       - [わかりやすい「WAI-ARIA 1.0」仕様解説書](https://www.amazon.co.jp/%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%E3%80%8CWAI-ARIA-1-0%E3%80%8D%E4%BB%95%E6%A7%98%E8%A7%A3%E8%AA%AC%E6%9B%B8-%E5%A4%A7%E8%97%A4-%E5%B9%B9-ebook/dp/B016XKNV9M)
