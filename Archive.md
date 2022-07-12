@@ -16,7 +16,7 @@
     - WAI-ARIAの参考記事など
       - [mdn:WAI-ARIAの基本](https://developer.mozilla.org/ja/docs/Learn/Accessibility/WAI-ARIA_basics)
       - [わかりやすい「WAI-ARIA 1.0」仕様解説書](https://www.amazon.co.jp/%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%E3%80%8CWAI-ARIA-1-0%E3%80%8D%E4%BB%95%E6%A7%98%E8%A7%A3%E8%AA%AC%E6%9B%B8-%E5%A4%A7%E8%97%A4-%E5%B9%B9-ebook/dp/B016XKNV9M)
-　　 - フロントエンド（テスト・QA・アクセシビリティ）
+    - フロントエンド（テスト・QA・アクセシビリティ）
       - アプリ・サービスで、QAエンジニアリングが注目されつつある中、テストの項目として、アクセシビリティも含まれる場合が増えてきている
       - [テスト・パフォーマンス・アクセシビリティ・セキュリティの4大品質に取り組むメルペイのフロントエンドチーム](https://engineering.mercari.com/blog/entry/20220209-7dbffabb5e/)
 - 画像のアスペクト比対応（正円の画像にしたい）
