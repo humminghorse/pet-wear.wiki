@@ -1,3 +1,19 @@
+## 20220719
+進捗: https://github.com/humminghorse/pet-wear/pull/7
+
+今日やったこと
+- テーブル
+  - https://developer.mozilla.org/ja/docs/Web/HTML/Element/tbody
+  - https://developer.mozilla.org/ja/docs/Web/HTML/Element/colgroup
+- グリッドレイアウト
+  - https://developer.mozilla.org/ja/docs/Web/CSS/grid-template-columns
+  - https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Grid_Layout
+
+次にやること
+- グリッドレイアウトのコンポーネントを使ってみる
+  - stepsを会員登録手順に入れてみる？
+  https://daisyui.com/components/steps/
+
 ## 20220712
 進捗: https://github.com/humminghorse/pet-wear/pull/6 
 
