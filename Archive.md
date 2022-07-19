@@ -8,6 +8,8 @@
 - グリッドレイアウト
   - https://developer.mozilla.org/ja/docs/Web/CSS/grid-template-columns
   - https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Grid_Layout
+- box-sizing
+  - https://developer.mozilla.org/ja/docs/Web/CSS/box-sizing
 
 次にやること
 - グリッドレイアウトのコンポーネントを使ってみる
