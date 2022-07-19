@@ -15,6 +15,8 @@
 - グリッドレイアウトのコンポーネントを使ってみる
   - stepsを会員登録手順に入れて、上書きで変更してみる？
   https://daisyui.com/components/steps/
+その次にやること
+- 会員登録フォーム？ログインフォーム？をつくる
 
 ## 20220712
 進捗: https://github.com/humminghorse/pet-wear/pull/6 
