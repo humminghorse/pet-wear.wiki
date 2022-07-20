@@ -18,10 +18,10 @@
 その次にやること
 - フォーム(会員登録用?)をつくる
   - それぞれのFormタグの、HTML構造やスタイル、コンポーネント化時のv-modelの更新、表示する値を理解して、それぞれにFormコンポーネントを作成する
-  　　- inputテキスト関連(type=text,number,date,datetime-local,email,passwordなど）
-  　　- textarea
-  　　- checkbox/radio
-  　　- select/option
+    - inputテキスト関連(type=text,number,date,datetime-local,email,passwordなど）
+    - textarea
+    - checkbox/radio
+    - select/option
 
 ## 20220712
 進捗: https://github.com/humminghorse/pet-wear/pull/6 
